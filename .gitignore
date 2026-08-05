@@ -1,0 +1,52 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+codegen/
+
+# LaTeX temporary files
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+
+# Generic temporary files
+*.tmp
+*.bak
+~$*
+
+# Large local caches
+.cache/
+tmp/
+
+# Do not ignore official experiment logs or formal results.

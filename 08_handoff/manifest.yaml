@@ -1,0 +1,14 @@
+project: cumcm16A-modeling
+parent_repository: null
+source_commit: null
+generated_at: null
+questions:
+  q1:
+    status: not_ready
+    path: 08_handoff/q1
+  q2:
+    status: not_ready
+    path: 08_handoff/q2
+  q3:
+    status: not_ready
+    path: 08_handoff/q3
